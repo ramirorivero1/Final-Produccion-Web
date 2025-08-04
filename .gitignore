@@ -1,0 +1,47 @@
+# --- Dependencias / compilados ---
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/vendor
+
+# --- Entorno y secretos ---
+/.env
+/.env.*.local
+.env.backup
+.env.production
+
+# --- Laravel caches & logs ---
+/bootstrap/cache/*
+/storage/*
+!/storage/app/
+!/storage/app/public/
+!/storage/framework/
+!/storage/framework/cache/
+!/storage/framework/cache/data/
+!/storage/framework/sessions/
+!/storage/framework/testing/
+!/storage/framework/views/
+!/storage/logs/
+
+# claves y extras de storage
+/storage/*.key
+/storage/pail
+
+# --- Herramientas / IDE ---
+/.fleet
+/.idea
+/.vscode
+/.zed
+
+# --- Misceláneos ---
+.phpactor.json
+.phpunit.result.cache
+/.phpunit.cache
+Homestead.json
+Homestead.yaml
+auth.json
+npm-debug.log
+yarn-error.log
+.DS_Store
+Thumbs.db
